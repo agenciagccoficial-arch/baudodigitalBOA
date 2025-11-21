@@ -78,7 +78,7 @@ export default function PricingPlans() {
               </div>
 
               <a href="https://www.ggcheckout.com/checkout/v2/DZQx7Q5ZdWmWlFqjmWyu" target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-green-500/50 mb-8 text-center">
-                Começar Agora
+                Começar Com o Básico
               </a>
 
               <div className="space-y-4">
