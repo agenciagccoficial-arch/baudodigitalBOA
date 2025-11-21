@@ -77,7 +77,7 @@ export default function PricingPlans() {
                 <span className="text-gray-400 ml-2">único pagamento</span>
               </div>
 
-              <a href="https://app.pushinpay.com.br/service/pay/A05E1FA1-73A8-4AF6-8F0A-59F5E96F257A" target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-green-500/50 mb-8 text-center">
+              <a href="https://www.ggcheckout.com/checkout/v2/DZQx7Q5ZdWmWlFqjmWyu" target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-green-500/50 mb-8 text-center">
                 Começar Agora
               </a>
 
@@ -109,8 +109,8 @@ export default function PricingPlans() {
                 <span className="text-gray-400 ml-2">único pagamento</span>
               </div>
 
-              <a href="https://app.pushinpay.com.br/service/pay/A05E1ED8-02E2-4F36-8B1D-BEF7D8452870" target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-600 hover:to-yellow-700 text-white py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-amber-500/50 mb-8 text-center">
-                Turbinar Agora 🚀
+              <a href="https://www.ggcheckout.com/checkout/v2/6eZ2cwvPW12DkzpavHRe" target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-600 hover:to-yellow-700 text-white py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-amber-500/50 mb-8 text-center">
+                QUERO O PREMIUM 🚀
               </a>
 
               <div className="space-y-3 max-h-96 overflow-y-auto pr-2 custom-scrollbar">
